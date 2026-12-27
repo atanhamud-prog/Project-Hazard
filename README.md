@@ -1,2 +1,3 @@
 # Project-Hazard
-Some Game i made 
+*gc cvuyhgdwbyef bv76kkbthnsbnynrbnii ehwvdfyidieshfiueyusuyedyuwduygauwaudawdahbsjskbduysebfuwefuysfuyfbsuyuybfsfusufusybfuysesbfuysfjhsebfjhsfsbfhsfbauhffhbfusfuuebdfuyenuy*
+Epic Gibberish Language 
